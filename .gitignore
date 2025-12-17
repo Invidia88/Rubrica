@@ -1,0 +1,10 @@
+# Mac
+.DS_Store
+
+# VS Code / Java
+.vscode/
+*.class
+
+# Build output
+out/
+bin/
